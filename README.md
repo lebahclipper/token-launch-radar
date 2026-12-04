@@ -1,3 +1,28 @@
+# token-launch-radar
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/lebahclipper/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/lebahclipper/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+A static dashboard that ranks every DefiLlama-tracked protocol with no token on
+record by what its launch could be worth — the whole strict pre-token universe,
+not just the 40-protocol watchlist. 198 rows on the board (all 40 watchlist
+protocols plus 158 more pre-token protocols below the $50M floor), each with an
+implied value and a 6-step farm plan. Top 5 by implied value: Steakhouse
+Financial $589.6M, Sentora Curator $560.7M, Gauntlet $353.8M, Veda $334.6M,
+USDD $223.2M.
+
+## Run it
+
+Requires Node.js 22.18 or later.
+
+```bash
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input kit/snapshot.json
+```
+
+Entered on [make.fun](https://make.fun/bounty/token-radar-01) — competition `token-radar-01`.
+
+---
+
 # Token Radar — make.fun bounty entry (token-radar-01)
 
 **Bounty:** “Build the best token launch radar”, make.fun, $1,325 USDC.
@@ -84,24 +109,8 @@ implied = round( tvl_usd × 0.28
   protocol with negative 7-day growth, and the farm-plan cost line now has
   its space after the action sentence.
 
-## Still missing for submission — do NOT submit until these are done
+## Submission status
 
-1. **GitHub repo under the user's account.** GitHub username is now known:
-   **lebahclipper** (profile exists, no public repos yet). Create a public
-   repo under that account (created after the competition opened,
-   2026-11-14T10:00:00Z — creating it now satisfies that), push this tree,
-   add the three live make.fun badges from the requirements to the repo
-   README, and set the repo About website to the make.fun bounty page with
-   topic `makefun`. If the repo owner ever differs from the make.fun
-   account's GitHub login, add `.makefun/owner.json` with the wallet.
-2. **make.fun sign-in with the user's wallet.** The user created a Phantom
-   Solana wallet on 2026-12-04, but the wallet address has not been shared
-   yet and the make.fun account is not connected. The submission is signed
-   with that wallet (Ed25519, base58) and the prize is paid to it — never
-   submit under any other keypair, and never ask for a seed phrase.
-3. **Transcripts bundle** from the recorded build sessions (the `bundle`
-   deliverable the requirements ask for).
-4. Submit via the make.fun CLI or API with the repo URL, commit SHA, title
-   and bundle, before 2026-12-14T10:00:00Z. Max 5 submissions/day, 10 total;
-   the last one before the deadline is final. **No entry fee for this bounty;
-   no money was spent building it.**
+- Repo: https://github.com/lebahclipper/token-launch-radar (public, files uploaded 2026-12-04)
+- make.fun account: connected with the owner's Phantom Solana wallet
+- Entry: built and verified locally, **not yet submitted** — submission via the make.fun CLI before Mon 14 Dec 2026, 10:00 UTC (18:00 WITA).
